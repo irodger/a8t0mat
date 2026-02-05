@@ -2,7 +2,7 @@
   "name": "a8t0m4t",
   "version": "1.0.0",
   "description": "The stressed-based game. Russian profanity.",
-  "keywords": [],
+  "keywords": ["app", "game", "stress"],
   "main": "src/index.js",
   "dependencies": {
     "@material-ui/core": "4.11.3",
